@@ -1,11 +1,15 @@
 # Wake County Mold Inspection Checklist
 
-Raleigh Mold & IAQ is a referral resource connecting Raleigh and Wake County, NC homeowners with independent local mold inspection and indoor air quality providers. Service-area only; no walk-in location.
+Raleigh Mold & IAQ is a referral resource connecting Raleigh and Wake County, NC homeowners with independent local mold inspection and testing providers.
 
 - Website: https://moldinspectionraleighnc.com
 - Mold testing guide: https://moldinspectionraleighnc.com/mold-testing-raleigh-nc
+- Apex mold remediation guide: https://moldinspectionraleighnc.com/mold-remediation-apex-nc
 - Phone: (984) 266-1035
 - LinkedIn: https://www.linkedin.com/company/raleigh-mold-iaq/
+- X: https://x.com/raleighmoldiaq
+- Facebook: https://www.facebook.com/raleighmoldiaq
+- Pinterest: https://www.pinterest.com/raleighmoldiaq/
 
 ## Before you book
 
