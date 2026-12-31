@@ -25,3 +25,16 @@ Raleigh Mold & IAQ is a referral resource connecting Raleigh and Wake County, NC
 ## Service area
 
 Raleigh, Cary, Apex, Holly Springs, Morrisville, Garner, Clayton, Wake Forest, Rolesville, and nearby Wake County communities.
+
+
+## Crawl Space Humidity Checklist — Wake County
+
+Wake County crawl spaces can trap humidity and musty odor below the living space. Use this prevention checklist and read the full guide: https://moldinspectionraleighnc.com/crawl-space-mold-remediation-raleigh-nc
+
+- [ ] Check for standing water, plumbing drips, and wet soil after rain
+- [ ] Look for torn, shifted, or missing vapor barrier sections
+- [ ] Note musty odor, staining, or visible growth on joists and subfloor
+- [ ] Keep gutters and downspouts directing water away from the foundation
+- [ ] Fix the moisture source first, then dry wet materials promptly, in line with EPA mold prevention guidance
+- [ ] Keep indoor humidity controlled and ventilate bathrooms and kitchens to the outdoors
+- [ ] Photograph conditions without disturbing suspected growth and note when odors are strongest
